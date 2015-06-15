@@ -14,7 +14,7 @@ The RESET pin on the DRV81711 clears all the registers.  NB if you run more than
 
 ## **Explaining the _stepper.begin (60, 8, 2, 0, 1, 0)_ ; statement:**
 
-The values for each of these bytes are:
+The values for each of these bytes are, in order:
 
 1.  Drive
 2.  Microstep
