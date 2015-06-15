@@ -12,7 +12,29 @@ CS should be set HIGH for the relevant chip being addressed, before initiating S
 The RESET pin on the DRV81711 clears all the registers.  NB if you run more than one driver, note that example sketch in the beginning of the setup(), toggles the reset pin.  Do this ONLY ONCE after power up, not before setting up each chip on the bus.  If you do this, it will reset the previous chip you initialised, when you reset before trying to init the current chip...
 
 
-## **Explaining the stepper.begin (70, 32, 2, 0, 1, 0) ; statement:**
+## **Explaining the _stepper.begin (60, 8, 2, 0, 1, 0)_ ; statement:**
+
+The values for each of these bytes are:
+
+1.  Drive
+2.  Microstep
+3.  Decay Mode
+4.  Gate Speed
+5.  Gate Drive
+6.  Deadtime
+
+Each of these variables map back to an entry in DRV8711.h:
+
+
+
+
+### Microstep:
+Select from one of these values:
+1/2/4/8/16/32/64/128/256
+
+
+
+
 
 
 
