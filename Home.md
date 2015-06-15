@@ -32,8 +32,10 @@ No idea, original Author, please assist
 
 ### Microstep:
 Select from one of these values:
+
 1/2/4/8/16/32/64/128/256
 
+In microstep mode, if you are using for example, a 1.8 degree stepper motor with 200 steps per rotation in fullstep, and you set Microstepping to 32 (which means 1/32nd microstep size) then it would take 200*32 = 6400 steps to rotate the motor 1 full revolution
 
 ### Decay Mode
 
