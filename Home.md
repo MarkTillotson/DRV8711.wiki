@@ -84,7 +84,15 @@ Original author to add details please
 
 ### stepper.power ();
 
-Original author to add details please -  THIS SOUND LIKE THE THING I WAS LOOKING FOR! in Issue 1? 
+Original author to add details please -  THIS SOUND LIKE THE THING I WAS LOOKING FOR! in Issue 1? Author please elaborate?  I found 
+
+stepper.power(DRV8711_FULL);
+
+and 
+
+stepper.power(DRV8711_HALF);
+
+but hoping we have more flexibility?  10%, 40%, 90%, etc?
 
 ### stepper.end ();
 
@@ -93,4 +101,3 @@ Original author to add details please
 ### stepper.set_enable ();
 
 Sets the Enable Bit.  See https://e2e.ti.com/support/applications/motor_drivers/f/38/t/359787 for details
-
