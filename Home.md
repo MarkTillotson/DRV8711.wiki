@@ -14,6 +14,12 @@ The RESET pin on the DRV81711 clears all the registers.  NB if you run more than
 
 ## **Explaining the _stepper.begin (60, 8, 2, 0, 1, 0)_ ; statement:**
 
+"stepper" is the name of your object you declare in the sketch, for example:
+
+DRV8711 stepper(CSpin) ;  
+
+and "begin" is one of the functions in this library.  In this case, it sets the initial values of some of the control registers on the DRV8711:
+
 The values for each of these bytes are, in order:
 
 1.  Drive
@@ -53,5 +59,4 @@ original Author, please assist
 ### Deadtime
 
 No idea, original Author, please assist
-
 
