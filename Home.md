@@ -60,7 +60,7 @@ original Author, please assist
 
 No idea, original Author, please assist
 
-## # Other Library Functions
+## Other Library Functions
 
 ### stepper.get_status (), HEX
 
