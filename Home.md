@@ -26,15 +26,30 @@ The values for each of these bytes are:
 Each of these variables map back to an entry in DRV8711.h:
 
 
+### Drive
 
+No idea, original Author, please assist
 
 ### Microstep:
 Select from one of these values:
 1/2/4/8/16/32/64/128/256
 
 
+### Decay Mode
+
+original Author, please assist
 
 
+### Gate Speed
 
+original Author, please assist
+
+### Gate Drive
+
+original Author, please assist
+
+### Deadtime
+
+No idea, original Author, please assist
 
 
