@@ -1,4 +1,4 @@
-# The DRV8711 Library is designed to control the TI DRV8711 Predriver chip.
+# The DRV8711 Library 
 
 Datasheet:  http://www.ti.com/lit/ds/symlink/drv8711.pdf
 
