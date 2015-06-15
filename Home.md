@@ -66,6 +66,10 @@ No idea, original Author, please assist
 
 Original author to add details please
 
+### stepper.clear_status
+
+Original author to add details please
+
 ### stepper.save_to_eeprom ();
 
 Original author to add details please
