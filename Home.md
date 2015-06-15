@@ -60,3 +60,33 @@ original Author, please assist
 
 No idea, original Author, please assist
 
+## # Other Library Functions
+
+### stepper.get_status (), HEX
+
+Original author to add details please
+
+### stepper.save_to_eeprom ();
+
+Original author to add details please
+
+### stepper.load_from_eeprom ();
+
+Original author to add details please
+
+### stepper.begin (); WITH EEPROM and WITHOUT EEPROM
+
+Original author to add details please
+
+### stepper.power ();
+
+Original author to add details please -  THIS SOUND LIKE THE THING I WAS LOOKING FOR! in Issue 1? 
+
+### stepper.end ();
+
+Original author to add details please
+
+### stepper.set_enable ();
+
+Sets the Enable Bit.  See https://e2e.ti.com/support/applications/motor_drivers/f/38/t/359787 for details
+
